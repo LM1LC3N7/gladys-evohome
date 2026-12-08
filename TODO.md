@@ -192,6 +192,7 @@ timeUntil}`, `{mode, state, untilTime}` (untilTime for the hot water only);
 - **Scene actions resolve `{ until }`** (ISO UTC, empty when permanent) for
   the next actions of a scene; errors come back in the language of the
   configuration.
+- 2026-12-08 — Logo: forbidden; https://www.resideo.com/us/en/corporate/legal/terms-and-conditions/ (Trademarks and Intellectual Property Disclaimer: the Resideo logo and product names are marks of Resideo Technologies, Inc., no licence granted). Holders read there and in the footer: Resideo Technologies, Inc.; Honeywell Home used under license from Honeywell International Inc. Trademark notice completed. No THIRD_PARTY_NOTICES.md in this repo.
 
 ## Next patch
 

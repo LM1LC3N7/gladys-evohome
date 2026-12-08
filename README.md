@@ -114,6 +114,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Honeywell, Resideo, Evohome and Total Connect Comfort are
-trademarks of their owners; this project is not affiliated with Honeywell or
-Resideo.
+Apache-2.0. Evohome, Total Connect Comfort, Resideo and its logo are trademarks of Resideo Technologies, Inc.; the Honeywell Home trademark is used by Resideo under license from Honeywell International Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Resideo or Honeywell.

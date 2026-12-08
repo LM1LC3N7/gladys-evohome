@@ -168,6 +168,4 @@ renvoyé au navigateur). L'intégration ne les envoie qu'à `tccna.resideo.com`,
 le cloud Total Connect Comfort de l'application Evohome, pour ouvrir une
 session ; elle garde les jetons d'accès et de rafraîchissement et
 l'identifiant d'utilisateur dans son dossier `/data` (avec une empreinte de
-l'e-mail, jamais le mot de passe). Honeywell, Evohome et Total Connect Comfort
-sont des marques de leurs propriétaires ; cette intégration est sans lien avec
-Honeywell ni Resideo.
+l'e-mail, jamais le mot de passe). Evohome, Total Connect Comfort, Resideo et son logo sont des marques de Resideo Technologies, Inc. ; la marque Honeywell Home est utilisée par Resideo sous licence de Honeywell International Inc. Cette intégration est non officielle, sans lien avec Resideo ni Honeywell, et non approuvée par eux.

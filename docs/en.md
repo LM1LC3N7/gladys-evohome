@@ -156,6 +156,4 @@ The e-mail and password are stored by Gladys as a secret (never sent back to
 the browser). The integration only sends them to `tccna.resideo.com`, the
 Total Connect Comfort cloud of the Evohome app, to open a session; it keeps
 the access and refresh tokens and the user id in its `/data` folder (with a
-hash of the e-mail, never the password). Honeywell, Evohome and Total Connect
-Comfort are trademarks of their owners; this integration is not affiliated
-with Honeywell or Resideo.
+hash of the e-mail, never the password). Evohome, Total Connect Comfort, Resideo and its logo are trademarks of Resideo Technologies, Inc.; the Honeywell Home trademark is used by Resideo under license from Honeywell International Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Resideo or Honeywell.

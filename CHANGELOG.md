@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Evohome, Resideo and Honeywell Home completed (README, docs); no logo, the Resideo terms grant no licence on its logo and marks
+
 ## [0.1.3] - 2026-12-03
 
 ### Security
